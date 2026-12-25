@@ -1,0 +1,8 @@
+.env
+__pycache__/
+data/raw/*
+data/processed/*
+results/*predictions.csv
+results/reconstruction_errors.csv
+models_saved/isolation_forest.pkl
+!**/.gitkeep

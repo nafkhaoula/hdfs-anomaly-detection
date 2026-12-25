@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+torch
+matplotlib
+joblib
+streamlit>=1.36
+google-genai
+python-dotenv
